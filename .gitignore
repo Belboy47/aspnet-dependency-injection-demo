@@ -1,0 +1,14 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+*.DotSettings.user
+appsettings*.json
+**/Properties/launchSettings.json
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
